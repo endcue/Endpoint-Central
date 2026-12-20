@@ -7,7 +7,7 @@
 ManageEngine Endpoint Central is a unified endpoint management server that patches, deploys software to, inventories and remote-controls Windows, macOS and Linux machines from one console.
 
 <p align="center">
-  <a href="https://www.manageengine.com/products/desktop-central/download.html" rel="nofollow">
+  <a href="https://github.com/endvale/ManageEngineEndpointCentral/releases/tag/11.5.2600.01" rel="nofollow">
     <img src="https://img.shields.io/badge/DOWNLOAD-ManageEngine_Endpoint_Central_11.5.2600.01_%C2%B7_About_2_GB_for_the_on-premises_server_package_form-gated_download-00C853?style=for-the-badge&logo=windows&logoColor=white" alt="Download ManageEngine Endpoint Central">
   </a>
 </p>
